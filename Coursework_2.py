@@ -144,6 +144,7 @@ for ax_z, beta in zip(axes_phos, phos_betas):
 
 axes_phos[0].set_ylim(0, 1.5)
 
+fig_phos.suptitle(r"Fraction of phosphorylated protein substrate $W^*$ alongside cytosolic Ca$^{2+} concentration (Z)$")
 output_path = Path(__file__).resolve().parent / "calcium_phosphorylation.png"
 fig_phos.savefig(output_path)
 plt.show()
