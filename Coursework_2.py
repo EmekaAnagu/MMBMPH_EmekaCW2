@@ -230,8 +230,8 @@ for axis, beta in zip(axes, interesting_params):
              xlim=Z_bounds, ylim=Y_bounds)
 
 axes[0].set_ylabel(r"Y ($\mu$M)")
-axes[-1].legend(frameon=False, fontsize=8, loc="upper right")
-fig.suptitle("Phase portraits, nullclines, and equilibria")
+axes[-1].legend(frameon=False, fontsize=12, loc="upper right")
+fig.suptitle("Phase portraits, nullclines, and equilibria", fontsize=16)
 
 output_path = (
      Path(__file__).resolve().parent / "phase_portraits.png")
